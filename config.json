@@ -1,7 +1,7 @@
 {
   "min_score": 55,
   "daily_apply_cap": 15,
-  "gemini_model": "gemini-2.5-flash",
+  "gemini_model": "gemini-3.8-flash",
   "greenhouse_companies": ["stripe", "airbnb", "figma", "databricks", "cloudflare", "instacart", "discord", "notion", "brex", "reddit"],
   "lever_companies": ["netflix", "palantir", "spotify", "plaid", "mistral", "cohere", "perplexity"],
   "title_must_match": "intern|internship|trainee|co-op",
