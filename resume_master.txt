@@ -1,0 +1,40 @@
+AKSHAT AGRAWAL
+Indore, India | 9179709718 | aakshat4444@gmail.com | linkedin.com/in/akshat-agrawal-b62b8b344 | github.com/Akshat144 | akshat144.github.io/Portfolio_website
+
+SUMMARY
+Third-year B.Tech Computer Science (AI) student (CGPA 7.9/10) seeking a software engineering internship. Hands-on experience building Python backends, REST API integrations, and LLM-powered applications, plus responsive frontends in React and Next.js. Built and deployed three live projects used by real users.
+
+EDUCATION
+Medicaps University, Indore: B.Tech, Computer Science (Artificial Intelligence) | Aug 2024 - May 2028 | CGPA 7.9/10
+
+TECHNICAL SKILLS
+Languages: Python, SQL, TypeScript
+Backend & AI: REST APIs, LangChain, RAG, Vector Databases, Gemini API, Multi-Agent Systems
+Frontend: React, Next.js, Tailwind CSS, Framer Motion, Streamlit
+Libraries: Pandas, NumPy, Scikit-learn, PyTorch, TensorFlow, Hugging Face Transformers
+Tools: Git, GitHub, Docker, VS Code, DSA
+
+EXPERIENCE
+Python Developer Intern, Syslan IT Solutions (Remote) | Jul 2026 - Present
+- Contribute to ongoing Python development projects, covering implementation, research, and documentation.
+
+AI Web Development Intern, InAmigos Foundation (Remote) | Jul 2026
+- Built the organization's official website in Next.js and React with a responsive layout and smooth horizontal scrolling, delivered within a two-week engagement.
+- Implemented 15+ interactive UI components using TypeScript, Tailwind CSS, and Framer Motion.
+
+PROJECTS
+Telecom Support RAG Assistant | Python, LangChain, Vector Databases, Streamlit | Jul 2026
+github.com/Akshat144/Telecom-Support-RAG-Assistant
+- Built a RAG-based assistant with LangChain and a vector database for real-time retrieval over complex datasets, improving retrieval accuracy by 35% over standard LLM queries.
+- Optimized the pipeline to categorize technical alarm logs automatically, cutting manual data-mapping time by 50%.
+
+EduAgent: Multi-Agent AI Interview Preparation Platform | Python, Gemini API, Streamlit | Feb - Mar 2026
+github.com/Akshat144/Edu-Agent
+- Designed a multi-agent system with the Gemini API that simulates HR and technical interviews and gives adaptive feedback, reducing interview preparation time by an estimated 40%.
+- Deployed the Streamlit interface, which maintained 99% uptime and generated 50+ tailored resumes for peer evaluations.
+
+ACHIEVEMENTS
+- Ranked 182 out of 20,000+ registrations in Nexus AI Quiz Ignite 2026, a national AI knowledge competition.
+
+CERTIFICATIONS
+Data Structures and Algorithms (GeeksforGeeks, Jul 2026) | Python (freeCodeCamp, Jul 2026) | Software Engineer (HackerRank, Jun 2026) | GenAI Powered Data Analytics Job Simulation (Tata/Forage, Oct 2025)
