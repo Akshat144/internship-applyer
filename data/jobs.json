@@ -1338,5 +1338,15 @@
     "score": 45,
     "found_on": "2026-12-16",
     "status": "skipped_low_score"
+  },
+  "https://stripe.com/jobs/search?gh_jid=8485426": {
+    "company": "stripe",
+    "title": "International People Risk & Compliance Lead",
+    "url": "https://stripe.com/jobs/search?gh_jid=8485426",
+    "location": "London",
+    "source": "greenhouse",
+    "score": 21,
+    "found_on": "2026-12-16",
+    "status": "skipped_low_score"
   }
 }
