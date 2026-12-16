@@ -1308,5 +1308,35 @@
     "score": 48,
     "found_on": "2026-12-12",
     "status": "skipped_low_score"
+  },
+  "https://stripe.com/jobs/search?gh_jid=8476324": {
+    "company": "stripe",
+    "title": "Strategy & Operations Business Partner, International Renewals",
+    "url": "https://stripe.com/jobs/search?gh_jid=8476324",
+    "location": "Dublin",
+    "source": "greenhouse",
+    "score": 27,
+    "found_on": "2026-12-16",
+    "status": "skipped_low_score"
+  },
+  "https://instacart.careers/job/?gh_jid=8487902": {
+    "company": "instacart",
+    "title": "Machine Learning Engineer, PhD Intern",
+    "url": "https://instacart.careers/job/?gh_jid=8487902",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "score": 45,
+    "found_on": "2026-12-16",
+    "status": "skipped_low_score"
+  },
+  "https://instacart.careers/job/?gh_jid=8487972": {
+    "company": "instacart",
+    "title": "Machine Learning PhD Intern, Economics",
+    "url": "https://instacart.careers/job/?gh_jid=8487972",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "score": 45,
+    "found_on": "2026-12-16",
+    "status": "skipped_low_score"
   }
 }
