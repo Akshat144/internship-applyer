@@ -1358,5 +1358,15 @@
     "score": 45,
     "found_on": "2026-12-17",
     "status": "skipped_low_score"
+  },
+  "https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004": {
+    "company": "figma",
+    "title": "International Communications Manager (London, United Kingdom)",
+    "url": "https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004",
+    "location": "London, England",
+    "source": "greenhouse",
+    "score": 33,
+    "found_on": "2026-12-17",
+    "status": "skipped_low_score"
   }
 }
