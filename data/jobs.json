@@ -1368,5 +1368,15 @@
     "score": 33,
     "found_on": "2026-12-17",
     "status": "skipped_low_score"
+  },
+  "https://stripe.com/jobs/search?gh_jid=8496305": {
+    "company": "stripe",
+    "title": "Finance & Strategy Intern",
+    "url": "https://stripe.com/jobs/search?gh_jid=8496305",
+    "location": "San Francisco, New York",
+    "source": "greenhouse",
+    "score": 39,
+    "found_on": "2026-12-17",
+    "status": "skipped_low_score"
   }
 }
