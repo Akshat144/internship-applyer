@@ -1348,5 +1348,15 @@
     "score": 21,
     "found_on": "2026-12-16",
     "status": "skipped_low_score"
+  },
+  "https://instacart.careers/job/?gh_jid=8488275": {
+    "company": "instacart",
+    "title": "Data Science PhD Intern",
+    "url": "https://instacart.careers/job/?gh_jid=8488275",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "score": 45,
+    "found_on": "2026-12-17",
+    "status": "skipped_low_score"
   }
 }
