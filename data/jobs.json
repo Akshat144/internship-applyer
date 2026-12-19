@@ -1378,5 +1378,25 @@
     "score": 39,
     "found_on": "2026-12-17",
     "status": "skipped_low_score"
+  },
+  "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417": {
+    "company": "cloudflare",
+    "title": "Intern Program Manager (12 month contract)",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+    "location": "Hybrid",
+    "source": "greenhouse",
+    "score": 39,
+    "found_on": "2026-12-19",
+    "status": "skipped_low_score"
+  },
+  "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397": {
+    "company": "cloudflare",
+    "title": "Intern Program Manager (12 month contract)",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+    "location": "Hybrid",
+    "source": "greenhouse",
+    "score": 39,
+    "found_on": "2026-12-19",
+    "status": "skipped_low_score"
   }
 }
